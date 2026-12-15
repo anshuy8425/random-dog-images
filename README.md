@@ -11,6 +11,6 @@ A simple and cute websites made for all dog lovers. Here you can explore your fa
 
 - ## 🛠️ Built With
 
-- **HTML** - Structure of the website
-- **CSS** - Design and Styling
-- **JavaScript** - For interactivity
+- **HTML** - Use to structure of the website
+- **CSS** - Use to Design and Styling in website
+- **JavaScript** - For good interactivity and better performance
